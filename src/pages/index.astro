@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import HeroSection from '../components/home/HeroSection.astro';
+import FeaturesSection from '../components/home/FeaturesSection.astro';
+import ForAthletesSection from '../components/home/ForAthletesSection.astro';
+import ForCoachesSection from '../components/home/ForCoachesSection.astro';
+import AppScreensSection from '../components/home/AppScreensSection.astro';
+import PrivacyTrustSection from '../components/home/PrivacyTrustSection.astro';
+import FinalCtaSection from '../components/home/FinalCtaSection.astro';
+import { siteConfig } from '../data/site';
+---
+
+<BaseLayout title="CoachSync" description={siteConfig.description}>
+  <Header />
+  <main>
+    <HeroSection />
+    <FeaturesSection />
+    <ForAthletesSection />
+    <ForCoachesSection />
+    <AppScreensSection />
+    <PrivacyTrustSection />
+    <FinalCtaSection />
+  </main>
+  <Footer />
+</BaseLayout>

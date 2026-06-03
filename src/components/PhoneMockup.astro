@@ -1,0 +1,124 @@
+---
+interface Props {
+  title: string;
+  variant?: 'dashboard' | 'nutrition' | 'training' | 'ai-chat' | 'planner' | 'coach-profile';
+}
+
+const { title, variant = 'dashboard' } = Astro.props;
+---
+
+<div class="flex flex-col items-center">
+  <div
+    class="relative w-[220px] overflow-hidden rounded-[32px] border border-primary/25 bg-surface-highest p-2 shadow-2xl shadow-primary/20 sm:w-[240px]"
+  >
+    <div class="overflow-hidden rounded-[26px] bg-bg-app">
+      <div class="flex items-center justify-between px-4 py-2 text-[10px] text-outline-muted">
+        <span>9:41</span>
+        <span>CoachSync</span>
+      </div>
+
+      {
+        variant === 'dashboard' && (
+          <div class="space-y-2 p-3">
+            <div class="rounded-xl bg-surface-high p-2">
+              <p class="text-[9px] text-outline-muted">Daily Targets</p>
+              <div class="mt-1 h-1.5 rounded-full bg-surface-bright">
+                <div class="h-full w-3/4 rounded-full bg-primary" />
+              </div>
+            </div>
+            <div class="rounded-xl bg-surface-high p-2">
+              <p class="text-[9px] text-outline-muted">Today's Tasks</p>
+              <div class="mt-1 space-y-1">
+                <div class="h-1.5 w-full rounded bg-surface-bright" />
+                <div class="h-1.5 w-4/5 rounded bg-surface-bright" />
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="rounded-xl bg-emerald-accent/20 p-2 text-[8px] text-emerald-accent">
+                Nutrition
+              </div>
+              <div class="rounded-xl bg-purple-accent/20 p-2 text-[8px] text-purple-accent">
+                CoachSync AI
+              </div>
+            </div>
+          </div>
+        )
+      }
+
+      {
+        variant === 'nutrition' && (
+          <div class="space-y-2 p-3">
+            <div class="flex justify-between gap-1">
+              <div class="h-8 w-8 rounded-full border-2 border-emerald-accent/60" />
+              <div class="h-8 w-8 rounded-full border-2 border-yellow-accent/60" />
+              <div class="h-8 w-8 rounded-full border-2 border-rose-accent/60" />
+            </div>
+            <div class="space-y-1.5">
+              <div class="h-2 rounded bg-surface-high" />
+              <div class="h-2 w-5/6 rounded bg-surface-high" />
+              <div class="h-2 w-4/6 rounded bg-surface-high" />
+            </div>
+          </div>
+        )
+      }
+
+      {
+        variant === 'training' && (
+          <div class="space-y-2 p-3">
+            <div class="rounded-xl bg-primary/20 p-2 text-[9px] text-primary">Training Overview</div>
+            <div class="grid grid-cols-7 gap-0.5">
+              {[...Array(14)].map(() => (
+                <div class="aspect-square rounded-sm bg-surface-high" />
+              ))}
+            </div>
+          </div>
+        )
+      }
+
+      {
+        variant === 'ai-chat' && (
+          <div class="space-y-2 p-3">
+            <div class="ml-auto max-w-[80%] rounded-xl rounded-tr-sm bg-primary/30 p-2 text-[8px]">
+              What should I focus on today?
+            </div>
+            <div class="max-w-[85%] rounded-xl rounded-tl-sm bg-surface-high p-2 text-[8px] text-text-secondary">
+              Prioritize recovery and hydration based on your recent load.
+            </div>
+          </div>
+        )
+      }
+
+      {
+        variant === 'planner' && (
+          <div class="space-y-2 p-3">
+            {[1, 2, 3].map((i) => (
+              <div class="flex items-center gap-2 rounded-lg bg-surface-high p-2">
+                <div class="h-3 w-3 rounded border border-primary/50" />
+                <div class="h-1.5 flex-1 rounded bg-surface-bright" />
+              </div>
+            ))}
+          </div>
+        )
+      }
+
+      {
+        variant === 'coach-profile' && (
+          <div class="space-y-2 p-3">
+            <div class="flex items-center gap-2">
+              <div class="h-8 w-8 rounded-full bg-indigo-accent/30" />
+              <div>
+                <div class="h-1.5 w-12 rounded bg-surface-bright" />
+                <div class="mt-1 h-1 w-8 rounded bg-surface-high" />
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="h-6 rounded-lg bg-surface-high" />
+              <div class="h-6 rounded-lg bg-surface-high" />
+            </div>
+          </div>
+        )
+      }
+    </div>
+  </div>
+  <p class="mt-4 text-sm font-medium text-text-secondary">{title}</p>
+</div>

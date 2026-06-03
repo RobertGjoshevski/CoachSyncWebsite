@@ -1,0 +1,36 @@
+---
+import Button from '../Button.astro';
+import StoreButtons from '../StoreButtons.astro';
+import PhoneMockup from '../PhoneMockup.astro';
+---
+
+<section class="section-container pb-16 pt-28 sm:pb-20 sm:pt-32">
+  <div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+    <div>
+      <p class="mb-4 inline-flex rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary">
+        CoachSync for iOS and Android
+      </p>
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+        The performance hub for athletes and coaches.
+      </h1>
+      <p class="mt-6 max-w-xl text-base leading-relaxed text-text-secondary sm:text-lg">
+        Plan training, track nutrition, follow daily tasks, review recovery signals, and
+        collaborate with your coach from one focused mobile app.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <Button href="#download" variant="cta">Download App</Button>
+        <Button href="#features" variant="secondary">Learn More</Button>
+      </div>
+      <div class="mt-8">
+        <StoreButtons />
+      </div>
+    </div>
+
+    <div class="relative flex justify-center lg:justify-end">
+      <div class="absolute -inset-8 rounded-full bg-primary/20 blur-3xl" aria-hidden="true"></div>
+      <div class="relative scale-110 sm:scale-125">
+        <PhoneMockup title="Athlete Dashboard" variant="dashboard" />
+      </div>
+    </div>
+  </div>
+</section>

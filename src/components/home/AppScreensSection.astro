@@ -1,0 +1,27 @@
+---
+import SectionHeader from '../SectionHeader.astro';
+import PhoneMockup from '../PhoneMockup.astro';
+import { appScreens } from '../../data/features';
+
+const variants = ['dashboard', 'nutrition', 'training', 'ai-chat', 'planner', 'coach-profile'] as const;
+---
+
+<section class="section-container py-16 sm:py-20">
+  <SectionHeader
+    eyebrow="App Preview"
+    title="A focused mobile experience for every part of your day."
+    description="Explore the core CoachSync screens athletes and coaches use to plan, track, and stay connected."
+    align="center"
+  />
+
+  <div class="mt-12 grid grid-cols-2 gap-6 sm:grid-cols-3 lg:gap-8">
+    {
+      appScreens.map((screen, index) => (
+        <PhoneMockup
+          title={screen.title}
+          variant={variants[index]}
+        />
+      ))
+    }
+  </div>
+</section>

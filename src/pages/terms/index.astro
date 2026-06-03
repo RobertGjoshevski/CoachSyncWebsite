@@ -1,0 +1,148 @@
+---
+import LegalLayout from '../../layouts/LegalLayout.astro';
+import { siteConfig } from '../../data/site';
+---
+
+<LegalLayout
+  title="Terms of Use"
+  description="CoachSync Terms of Use — rules and guidelines for using the app."
+>
+  <p>
+    These Terms of Use ("Terms") govern your access to and use of the CoachSync mobile application
+    and related services (the "Service") provided by {siteConfig.company}. By using CoachSync, you
+    agree to these Terms.
+  </p>
+
+  <p>
+    <strong>Important:</strong> These Terms are provided for App Store and Google Play distribution
+    requirements. Final legal text should be reviewed by the app owner or legal counsel.
+  </p>
+
+  <h2>1. Acceptance of Terms</h2>
+  <p>
+    By downloading, installing, or using CoachSync, you confirm that you have read, understood, and
+    agree to be bound by these Terms and our Privacy Policy.
+  </p>
+
+  <h2>2. Description of CoachSync</h2>
+  <p>
+    CoachSync is a performance planning and tracking application for athletes and coaches. It helps
+    users plan training, log nutrition, manage tasks, review health and body composition data, use
+    AI-assisted workflows, and collaborate with connected coaches or athletes.
+  </p>
+
+  <h2>3. Eligibility and Accounts</h2>
+  <p>
+    You must be at least 13 years old (or the minimum age required in your jurisdiction) to use the
+    Service. You are responsible for maintaining the confidentiality of your account credentials and
+    for all activity under your account.
+  </p>
+
+  <h2>4. User Responsibilities</h2>
+  <p>You agree to:</p>
+  <ul>
+    <li>Provide accurate information when creating and maintaining your account.</li>
+    <li>Use the Service in compliance with applicable laws and these Terms.</li>
+    <li>Not misuse, disrupt, or attempt to gain unauthorized access to the Service.</li>
+    <li>Not upload content that is unlawful, harmful, or infringes others' rights.</li>
+  </ul>
+
+  <h2>5. Coach-Athlete Collaboration Disclaimer</h2>
+  <p>
+    CoachSync facilitates communication and data sharing between coaches and athletes. We do not
+    verify coaching credentials, qualifications, or the accuracy of shared information. Users are
+    responsible for their own coaching relationships and decisions.
+  </p>
+
+  <h2>6. Health, Nutrition, Training, and AI Disclaimer</h2>
+  <p>
+    Information provided through CoachSync — including AI-generated content — is for planning,
+    tracking, educational, and informational support only. It may not be accurate, complete, or
+    suitable for your individual circumstances.
+  </p>
+
+  <h2>7. Not Medical Advice</h2>
+  <p>
+    CoachSync is for planning, tracking, educational, and informational support. It does not provide
+    medical advice, diagnosis, treatment, or professional coaching certification. Users should
+    consult qualified professionals for medical, nutrition, injury, or training decisions.
+  </p>
+
+  <h2>8. Subscriptions and Payments</h2>
+  <p>
+    If CoachSync offers paid subscriptions or in-app purchases, pricing and billing terms will be
+    presented at the time of purchase. Subscriptions may auto-renew unless cancelled according to
+    the applicable platform rules.
+  </p>
+
+  <h2>9. App Store / Google Play Payment Handling</h2>
+  <p>
+    Purchases made through the Apple App Store or Google Play Store are processed by the respective
+    platform. Refunds and billing disputes may be subject to the platform's policies. Contact the
+    platform directly for purchase-related issues where applicable.
+  </p>
+
+  <h2>10. User Content</h2>
+  <p>
+    You retain ownership of content you submit to the Service. By submitting content, you grant us
+    a limited license to use, store, and display it as necessary to operate and improve the Service,
+    including sharing with connected coaches or athletes when you enable collaboration features.
+  </p>
+
+  <h2>11. Acceptable Use</h2>
+  <p>You may not use CoachSync to:</p>
+  <ul>
+    <li>Violate laws or third-party rights.</li>
+    <li>Harass, abuse, or harm others.</li>
+    <li>Transmit malware or attempt to compromise the Service.</li>
+    <li>Scrape, reverse engineer, or exploit the Service without authorization.</li>
+  </ul>
+
+  <h2>12. Intellectual Property</h2>
+  <p>
+    CoachSync, including its design, features, branding, and software, is owned by {siteConfig.company}
+    or its licensors and is protected by intellectual property laws. These Terms do not grant you
+    ownership of the Service or its content.
+  </p>
+
+  <h2>13. Third-Party Services</h2>
+  <p>
+    The Service may integrate with or link to third-party services. We are not responsible for
+    third-party services, and your use of them is subject to their own terms and policies.
+  </p>
+
+  <h2>14. Account Suspension or Termination</h2>
+  <p>
+    We may suspend or terminate your access to the Service if you violate these Terms or if we
+    reasonably believe your use poses a risk to the Service or other users. You may delete your
+    account at any time as described on our Delete Account page.
+  </p>
+
+  <h2>15. Disclaimers</h2>
+  <p>
+    THE SERVICE IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, WHETHER
+    EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+    NON-INFRINGEMENT.
+  </p>
+
+  <h2>16. Limitation of Liability</h2>
+  <p>
+    TO THE MAXIMUM EXTENT PERMITTED BY LAW, {siteConfig.company.toUpperCase()} AND ITS AFFILIATES
+    SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES,
+    OR ANY LOSS OF PROFITS, DATA, OR GOODWILL, ARISING FROM YOUR USE OF THE SERVICE.
+  </p>
+
+  <h2>17. Changes to Terms</h2>
+  <p>
+    We may update these Terms from time to time. We will post the updated Terms on this page and
+    update the "Last updated" date. Continued use of the Service after changes constitutes acceptance
+    of the updated Terms.
+  </p>
+
+  <h2>18. Contact</h2>
+  <p>
+    For questions about these Terms, contact us at{' '}
+    <a href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a> or visit our{' '}
+    <a href="/support/">Support page</a>.
+  </p>
+</LegalLayout>

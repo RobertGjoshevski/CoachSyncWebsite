@@ -1,0 +1,27 @@
+---
+import SectionHeader from '../SectionHeader.astro';
+import { athleteBullets } from '../../data/features';
+---
+
+<section id="for-athletes" class="section-container py-16 sm:py-20">
+  <div class="glass-card glass-card-glow grid gap-10 p-8 sm:p-10 lg:grid-cols-2 lg:items-center">
+    <SectionHeader
+      title="Everything an athlete needs to stay consistent."
+      description="Stay focused on daily execution with a dashboard built around your sport, goals, and training rhythm."
+    />
+    <ul class="space-y-4">
+      {
+        athleteBullets.map((bullet) => (
+          <li class="flex gap-3 text-sm leading-relaxed text-text-secondary sm:text-base">
+            <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/20 text-primary">
+              <svg class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+              </svg>
+            </span>
+            {bullet}
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

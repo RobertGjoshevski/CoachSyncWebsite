@@ -1,0 +1,32 @@
+---
+import SectionHeader from '../SectionHeader.astro';
+import Button from '../Button.astro';
+import { trustBullets } from '../../data/features';
+---
+
+<section class="section-container py-16 sm:py-20">
+  <div class="glass-card glass-card-glow p-8 sm:p-10">
+    <SectionHeader
+      eyebrow="Privacy & Trust"
+      title="Built with privacy and control in mind."
+      description="CoachSync stores app data locally and in cloud services when users sign in. Users can manage their profile, sign in with supported providers, and request account deletion from the app. AI features may process user-provided prompts and context to generate responses."
+    />
+
+    <ul class="mt-8 grid gap-4 sm:grid-cols-2">
+      {
+        trustBullets.map((bullet) => (
+          <li class="flex items-start gap-3 rounded-2xl border border-outline/30 bg-surface-high/60 p-4 text-sm text-text-secondary">
+            <span class="text-primary">✓</span>
+            {bullet}
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="mt-8 flex flex-wrap gap-4">
+      <Button href="/privacy/" variant="secondary">Privacy Policy</Button>
+      <Button href="/terms/" variant="secondary">Terms of Use</Button>
+      <Button href="/delete-account/" variant="secondary">Delete Account</Button>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,31 @@
+---
+import SectionHeader from '../SectionHeader.astro';
+import { coachBullets } from '../../data/features';
+---
+
+<section id="for-coaches" class="section-container py-16 sm:py-20">
+  <div class="glass-card glass-card-glow grid gap-10 p-8 sm:p-10 lg:grid-cols-2 lg:items-center">
+    <div class="order-2 lg:order-1">
+      <ul class="space-y-4">
+        {
+          coachBullets.map((bullet) => (
+            <li class="flex gap-3 text-sm leading-relaxed text-text-secondary sm:text-base">
+              <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-cta-green/20 text-cta-green">
+                <svg class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+                </svg>
+              </span>
+              {bullet}
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+    <div class="order-1 lg:order-2">
+      <SectionHeader
+        title="Built for the coach-athlete relationship."
+        description="Coaches can manage athlete connections, training locations, client profiles, shared nutrition views, notifications, and messaging without jumping between disconnected tools."
+      />
+    </div>
+  </div>
+</section>

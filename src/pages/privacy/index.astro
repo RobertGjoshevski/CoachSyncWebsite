@@ -1,0 +1,150 @@
+---
+import LegalLayout from '../../layouts/LegalLayout.astro';
+import { siteConfig } from '../../data/site';
+---
+
+<LegalLayout
+  title="Privacy Policy"
+  description="CoachSync Privacy Policy — how we collect, use, and protect your data."
+>
+  <p>
+    This Privacy Policy describes how {siteConfig.company} ("we", "us", or "our") collects,
+    uses, and shares information when you use the CoachSync mobile application and related
+    services (collectively, the "Service"). By using CoachSync, you agree to the practices
+    described in this policy.
+  </p>
+
+  <p>
+    <strong>Important:</strong> This policy is provided for App Store and Google Play distribution
+    requirements. Final legal text should be reviewed by the app owner or legal counsel.
+  </p>
+
+  <h2>1. Introduction</h2>
+  <p>
+    CoachSync is a performance planning and tracking app for athletes and coaches. It is not a
+    medical app and does not provide medical advice, diagnosis, or treatment.
+  </p>
+
+  <h2>2. Information We Collect</h2>
+  <p>We may collect the following categories of information:</p>
+  <ul>
+    <li>Email address, display name, profile photo, and authentication identifiers.</li>
+    <li>Onboarding answers such as role, sport, goals, training frequency, and preferences.</li>
+    <li>Tasks, planner entries, notes, goals, and progress data.</li>
+    <li>Nutrition logs, foods, recipes, meal photos, barcode lookups, hydration, and macro targets.</li>
+    <li>Health sync and body composition entries if you enable or enter them.</li>
+    <li>Coach profiles, athlete profiles, collaboration requests, locations, and messages.</li>
+    <li>AI chat prompts, context, generated responses, and exports where applicable.</li>
+    <li>Support messages and usage diagnostics.</li>
+  </ul>
+
+  <h2>3. How We Use Information</h2>
+  <p>We use collected information to:</p>
+  <ul>
+    <li>Provide, maintain, and improve the Service.</li>
+    <li>Personalize your experience and display relevant content.</li>
+    <li>Enable coach-athlete collaboration features you choose to use.</li>
+    <li>Process AI-assisted requests and generate responses.</li>
+    <li>Send notifications related to your account and app activity.</li>
+    <li>Respond to support requests and troubleshoot issues.</li>
+    <li>Comply with legal obligations and enforce our Terms of Use.</li>
+  </ul>
+
+  <h2>4. Authentication and Account Data</h2>
+  <p>
+    CoachSync supports sign-in through supported authentication providers. We store account
+    identifiers and profile information necessary to maintain your account and sync your data
+    across devices when you are signed in.
+  </p>
+
+  <h2>5. Training, Nutrition, Health, and Collaboration Data</h2>
+  <p>
+    Data you enter or sync — including training plans, tasks, nutrition logs, health metrics,
+    body composition entries, coach profiles, and messages — is used to provide the features
+    you interact with. Some data may be shared with connected coaches or athletes when you
+    enable collaboration features.
+  </p>
+
+  <h2>6. AI Processing and Third-Party AI Providers</h2>
+  <p>
+    When you use AI features, your prompts and relevant context may be processed by third-party
+    AI providers to generate responses. We do not use AI features to provide medical advice.
+    Avoid submitting sensitive health information you do not want processed for AI responses.
+  </p>
+
+  <h2>7. Local Storage and Cloud Storage</h2>
+  <p>
+    CoachSync may store data locally on your device and in cloud services when you sign in.
+    Local data helps the app function offline or with reduced connectivity. Cloud storage enables
+    sync, backup, and collaboration features.
+  </p>
+
+  <h2>8. Health Data and Optional Device Integrations</h2>
+  <p>
+    If you connect health or fitness integrations, CoachSync may access data you authorize,
+    such as activity, sleep, or recovery metrics. You can manage or revoke these integrations
+    through your device or app settings.
+  </p>
+
+  <h2>9. Third-Party Services</h2>
+  <p>
+    We may use third-party services for authentication, cloud hosting, analytics, notifications,
+    AI processing, and other infrastructure. These providers process data on our behalf according
+    to their own privacy policies and our agreements with them.
+  </p>
+
+  <h2>10. Notifications</h2>
+  <p>
+    With your permission, we may send push notifications about tasks, messages, coach requests,
+    and other app activity. You can manage notification preferences in your device or app settings.
+  </p>
+
+  <h2>11. Data Sharing and Coach-Athlete Sharing</h2>
+  <p>
+    We do not sell your personal information. We may share data with connected coaches or athletes
+    when you use collaboration features, with service providers who assist in operating the Service,
+    and when required by law or to protect rights and safety.
+  </p>
+
+  <h2>12. Data Retention</h2>
+  <p>
+    We retain your information for as long as your account is active or as needed to provide the
+    Service, comply with legal obligations, resolve disputes, and enforce agreements. You may
+    request account deletion as described below.
+  </p>
+
+  <h2>13. Account Deletion</h2>
+  <p>
+    You can request deletion of your CoachSync account from within the app or by following the
+    instructions on our <a href="/delete-account/">Delete Account</a> page. Upon deletion, we will
+    remove or anonymize your personal data subject to legal retention requirements.
+  </p>
+
+  <h2>14. Security</h2>
+  <p>
+    We implement reasonable technical and organizational measures to protect your information.
+    However, no method of transmission or storage is completely secure, and we cannot guarantee
+    absolute security.
+  </p>
+
+  <h2>15. Children's Privacy</h2>
+  <p>
+    CoachSync is not directed to children under 13 (or the applicable age in your jurisdiction).
+    We do not knowingly collect personal information from children. If you believe a child has
+    provided us with personal information, please contact us.
+  </p>
+
+  <h2>16. Changes to This Policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time. We will post the updated policy on this
+    page and update the "Last updated" date. Continued use of the Service after changes constitutes
+    acceptance of the updated policy.
+  </p>
+
+  <h2>17. Contact</h2>
+  <p>
+    For privacy-related questions, contact us at{' '}
+    <a href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a> or visit our{' '}
+    <a href="/support/">Support page</a>.
+  </p>
+</LegalLayout>

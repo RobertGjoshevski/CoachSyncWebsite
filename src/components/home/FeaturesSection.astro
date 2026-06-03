@@ -1,0 +1,17 @@
+---
+import SectionHeader from '../SectionHeader.astro';
+import FeatureCard from '../FeatureCard.astro';
+import { features } from '../../data/features';
+---
+
+<section id="features" class="section-container py-16 sm:py-20">
+  <SectionHeader
+    eyebrow="Features"
+    title="Everything around your training day, connected."
+    description="CoachSync combines planning, nutrition, AI assistance, health sync, and coach-athlete communication so progress is easier to understand and act on."
+  />
+
+  <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    {features.map((feature) => <FeatureCard feature={feature} />)}
+  </div>
+</section>
